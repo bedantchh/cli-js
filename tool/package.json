@@ -13,6 +13,8 @@
   "type": "commonjs",
   "dependencies": {
     "arg": "^5.0.2",
-    "chalk": "^4.1.2"
+    "chalk": "^4.1.2",
+    "cosmiconfig": "^9.0.1",
+    "pkg-up": "^3.1.0"
   }
 }
